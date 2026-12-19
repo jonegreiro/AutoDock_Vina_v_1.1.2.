@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Molecular Docking Pipeline with AutoDock Vina 1.1.2"
+type: software
+authors:
+  - family-names: "Negreiro"
+    given-names: "Jonatas Martins"
+    affiliation: "Department of Organic and Inorganic Chemistry, Federal University of Ceará, Brazil"
+abstract: >-
+  A cloud-based molecular docking pipeline that runs entirely in Google Colab,
+  designed for teaching computational chemistry and computer-aided drug design
+  without local software installation. The notebook guides users from PDB
+  target preparation and redocking validation (RMSD) to ligand preparation
+  from SMILES and AutoDock Vina 1.1.2 docking simulations.
+keywords:
+  - molecular docking
+  - AutoDock Vina
+  - Google Colab
+  - computational chemistry education
+  - computer-aided drug design
+  - CURE
+version: "1.0.0"
+license: MIT
+repository-code: "https://github.com/jonegreiro/AutoDock_Vina_v_1.1.2."
