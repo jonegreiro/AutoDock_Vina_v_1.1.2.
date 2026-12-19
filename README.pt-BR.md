@@ -28,14 +28,6 @@ A partir de uma estrutura proteica do Protein Data Bank (PDB), o notebook guia o
 - Nenhuma instalação local: Biopython, py3Dmol, PDB2PQR, RDKit, Open Babel, MGLTools e AutoDock Vina 1.1.2 são instalados automaticamente no ambiente do Colab.
 - Um ID PDB do alvo de interesse ou arquivos próprios de receptor/ligante.
 
-## Uso educacional
-
-Este pipeline foi desenvolvido para a disciplina de Química Orgânica Teórica II do curso de Farmácia da Universidade Federal do Ceará (UFC), em uma experiência de pesquisa de graduação baseada em curso (CURE). Os estudantes selecionaram um anti-inflamatório não esteroidal (AINE) co-cristalizado com COX-1 ou COX-2, propuseram derivados estruturais com base nas reações orgânicas da disciplina e avaliaram afinidades de ligação preditas, interações intermoleculares e perfis de drug-likeness.
-
-## Como citar
-
-> Negreiro, J. M. *Molecular Docking Pipeline with AutoDock Vina 1.1.2* (Version 1.0.0) [Computer software]. Zenodo.
-
 ## Licença
 
 Este projeto é distribuído sob a licença MIT – veja o arquivo [LICENSE](LICENSE). As ferramentas de terceiros instaladas pelo notebook permanecem sob suas próprias licenças.
