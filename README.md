@@ -38,6 +38,10 @@ Starting from a protein structure in the Protein Data Bank (PDB), the notebook g
 | `Atividade 2 - Pipeline de docking molecular.pdf` | Guided activity 2 – the molecular docking pipeline (Portuguese) |
 | `Atividade 3 - Manipulando a ferramenta de desenho de estruturas químicas.pdf` | Guided activity 3 – chemical structure drawing tools (Portuguese) |
 | `Atividade 4 - Explorando o servidor da web SwissADME^.pdf` | Guided activity 4 – the SwissADME web server (Portuguese) |
+| `Activity 1 (PDB).pdf` | Guided activity 1 – exploring the Protein Data Bank (English) |
+| `Activity 2 - Molecular docking pipeline.pdf` | Guided activity 2 – the molecular docking pipeline (English) |
+| `Activity 3 - Chemical structure drawing tools.pdf` | Guided activity 3 – chemical structure drawing tools (English) |
+| `Activity 4 - Exploring the SwissADME web server.pdf` | Guided activity 4 – the SwissADME web server (English) |
 | `Docking_*.rar` | Example docking outputs for COX targets (1EQG, 1PXX, 3KK6, 5F1A, 5IKR) |
 
 ## License
