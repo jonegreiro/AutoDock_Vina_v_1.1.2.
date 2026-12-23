@@ -44,6 +44,10 @@ A partir de uma estrutura proteica do Protein Data Bank (PDB), o notebook guia o
 | `Activity 4 - Exploring the SwissADME web server.pdf` | Atividade guiada 4 – o servidor web SwissADME (inglês) |
 | `Docking_*.rar` | Exemplos de resultados de *docking* para alvos COX (1EQG, 1PXX, 3KK6, 5F1A, 5IKR) |
 
+## Como citar
+
+Negreiro, J. M. *Molecular Docking Pipeline with AutoDock Vina 1.1.2* (Version 1.0.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.25579354
+
 ## Licença
 
 Este projeto é distribuído sob a licença MIT – veja o arquivo [LICENSE](LICENSE). As ferramentas de terceiros instaladas pelo notebook permanecem sob suas próprias licenças.
